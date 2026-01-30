@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f0f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-container {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 64, 128, 0.15);
+}
+
+.form-header h1 {
+  color: #0a3d91;
+  text-align: center;
+}
+
+.form-header p {
+  text-align: center;
+  color: #555;
+}
+
+.progress-bar {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+
+.progress-step {
+  width: 40px;
+  height: 40px;
+  background: #d0e2ff;
+  color: #0a3d91;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-step.active,
+.progress-step.completed {
+  background: #0a3d91;
+  color: white;
+}
+
+.form-step {
+  display: none;
+}
+
+.form-step.active {
+  display: block;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfe0ff;
+  border-radius: 6px;
+}
+
+input:focus {
+  border-color: #0a3d91;
+  outline: none;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 14px;
+  display: none;
+}
+
+.success-icon {
+  color: #0a3d91;
+  display: none;
+}
+
+.strength-bar {
+  background: #e0ecff;
+  height: 6px;
+  border-radius: 4px;
+}
+
+#strength-fill {
+  height: 100%;
+  width: 0%;
+  background: #0a3d91;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#next-btn,
+#submit-btn {
+  background: #0a3d91;
+  color: white;
+}
+
+#prev-btn {
+  background: #e6efff;
+  color: #0a3d91;
+}
+
+.dependent-field {
+  display: none;
+}
+
+.dependent-field.active {
+  display: block;
+}

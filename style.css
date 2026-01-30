@@ -1,0 +1,26 @@
+#asid{
+    color: #c5446b
+}
+.heading{
+    color: #48455f;
+}
+
+h4{
+    color:rgb(113, 12, 53);
+}
+*{
+    font-family: 'times new roman', times, serif;
+    background-color: rgb(215, 197, 200);
+}
+#outer {
+    font-size: 25px;
+}
+#inner {
+    font-size: 10px;
+}
+#box {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(128, 87, 116, 0.7);
+    border-radius: 50%;
+}

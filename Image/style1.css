@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+    background-color:#dc586d;
+}
+
+*{
+    text-align: center;
+    background-color:#fb9590;
+    font-family:Arial, Helvetica, sans-serif;
+}
+input{
+    width:30%;
+}
+#Name{
+    color: #ffd5dc;
+}
